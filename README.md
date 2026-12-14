@@ -144,3 +144,34 @@ Prepared as an Engineering Hydrology course project. The repository documents th
 ## Author and contact
 
 Add your preferred professional name and a contact method here, or link to your GitHub profile. Do not publish student or other private identifiers.
+
+
+## Basin Model
+
+The Darband watershed was represented by seven subbasins and three river reaches connected through junctions.
+
+![HEC-HMS basin model showing seven subbasins and three reaches](figures/basin_model.png)
+
+## Watershed Characteristics
+
+The watershed was delineated and characterized using topographic and morphometric parameters.
+
+![Darband watershed map](figures/watershed_map.png)
+
+## Model Calibration and Results
+
+The simulated hydrograph was compared with the observed discharge hydrograph to assess the calibration performance.
+
+![Observed and simulated discharge hydrographs](figures/final_calibration_hydrograph.png)
+
+## Calibrated Model Parameters
+
+The following figure summarizes the final parameter values used in the manually calibrated model.
+
+![Final calibrated HEC-HMS parameters](figures/calibrated_parameters.png)
+
+## Calibration Process
+
+The following figure illustrates selected stages of the manual calibration process.
+
+![Comparison of calibration iterations](figures/calibration_iterations.png)
