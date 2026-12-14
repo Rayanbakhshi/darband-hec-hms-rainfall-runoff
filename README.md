@@ -1,177 +1,246 @@
-# Darband Watershed Rainfall–Runoff Modelling with HEC-HMS
+# Darband Watershed Rainfall–Runoff Modelling Using HEC-HMS
 
-A course-based hydrological modelling project for the Darband watershed in Tehran, Iran. The project develops an event-based rainfall–runoff model in **HEC-HMS** and calibrates its loss, transform, and channel-routing parameters against an observed flood hydrograph.
+An event-based hydrological modelling and calibration study of the Darband watershed, Tehran, Iran, using the Hydrologic Modeling System (HEC-HMS).
 
-> **Project status:** Event calibration completed. The model has been calibrated against the 15 April 2013 event; independent validation using a separate storm event has not been documented in this project.
+---
 
-## Project overview
+## Technical Report
 
-The objective was to construct a hydrological model of the Darband watershed, simulate the rainfall–runoff response to a storm recorded on **15 April 2013**, and calibrate the model using the observed discharge hydrograph at the watershed outlet.
+**[View / Download the Complete Technical Report (PDF)](Darband_Technical_Report.pdf)**
 
-The rainfall event was recorded by the **Kolakchal rain gauge**. The observed discharge hydrograph was provided for the watershed outlet. The model assumes **no baseflow** during the simulation period.
+The technical report documents the watershed characteristics, model development, hydrological methods, automated optimisation attempts, manual calibration process, and sensitivity analysis.
 
-### Model configuration
+---
 
-- **Study area:** Darband watershed, Tehran, Iran
-- **Event:** 15 April 2013
-- **Rainfall input:** Kolakchal rain gauge
-- **Observed flow:** Discharge hydrograph at the watershed outlet
-- **Basin discretisation:** 7 subbasins (`Subbasin1`–`Subbasin7`)
-- **Channel network:** 3 reaches (`Reach1`–`Reach3`)
-- **Flow routing network:** Subbasin contributions are connected through `Junction1` and `Junction2` and routed toward `Break Point 1 / Sink-1` at the outlet
-- **Baseflow:** None (zero baseflow assumption)
-- **Unit system:** Metric units are used in the project report; confirm the HEC-HMS project unit setting before reusing the model.
+## 1. Project Overview
 
-## Hydrological methods
+This project develops an event-based rainfall–runoff model for the Darband watershed in Tehran, Iran. The model was developed in HEC-HMS and calibrated using rainfall and observed discharge data associated with the storm event of **15 April 2013**.
 
-| Model component | Method | Role in the model |
+The rainfall event was recorded at the Kolakchal rain gauge, while the observed flood hydrograph represents discharge at the watershed outlet.
+
+The main objective was to reproduce the observed runoff response by estimating suitable loss, transform, and channel-routing parameters.
+
+The modelling exercise was carried out under the assumption of zero baseflow.
+
+### Study Area and Model Structure
+
+The Darband watershed was discretised into:
+
+- **7 subbasins:** Subbasin1 to Subbasin7
+- **3 river reaches:** Reach1, Reach2, and Reach3
+- **2 junctions:** Junction1 and Junction2
+- **1 watershed outlet:** Break Point 1 / Sink-1
+
+Runoff generated from the individual subbasins is transferred through the connected channel network and routed towards the watershed outlet.
+
+The catchment characteristics were examined using area and morphometric parameters, including flow path length, channel slope, basin slope, relief, relief ratio, and drainage density.
+
+---
+
+## 2. Hydrological Modelling Methods
+
+Three principal hydrological methods were selected to represent the rainfall–runoff processes and channel routing.
+
+| Model Component | Selected Method | Description |
 |---|---|---|
-| Loss | SCS Curve Number (SCS-CN) | Estimates rainfall losses and effective rainfall for each subbasin. |
-| Transform | Snyder Unit Hydrograph | Converts effective rainfall to direct runoff hydrographs. |
-| Reach routing | Muskingum | Routes and attenuates flow through the three channel reaches. |
-| Baseflow | None | Baseflow was set to zero, as specified in the assignment. |
+| Loss | SCS Curve Number (SCS-CN) | Estimation of rainfall losses and effective rainfall |
+| Transform | Snyder Unit Hydrograph | Transformation of effective rainfall into direct runoff |
+| Channel Routing | Muskingum | Flood routing through the three river reaches |
+| Baseflow | None | Baseflow assumed to be zero |
 
-## Calibration approach and reported final parameters
+### Initial Model Parameters
 
-The initial model did not reproduce the observed peak satisfactorily. Calibration was therefore explored in stages, first using the HEC-HMS optimisation tools and then through manual parameter adjustment.
+The initial parameter configuration included:
 
-### Automated optimisation trials
+| Parameter | Initial Value |
+|---|---:|
+| SCS Curve Number (CN) | 70 |
+| Snyder Standard Lag | 1.5 h |
+| Snyder Peaking Coefficient | 0.60 |
+| Muskingum X | 0.20 |
 
-The optimisation process was explored for the SCS-CN scale factor, Snyder standard lag, Snyder peaking coefficient, and Muskingum routing parameter `K`. Some automated results were rejected because they were physically implausible or inconsistent with the parameter bounds. Examples documented in the project report include very large Snyder lag values and an optimised Muskingum `K` of 150 hours despite the intended search interval of 0.1–1 hour. These automated values were **not** accepted as final model parameters.
+The initial model simulation did not adequately reproduce the observed flood hydrograph, particularly its peak discharge and timing. Parameter calibration was therefore carried out in several stages.
 
-### Manual calibration values
+---
 
-The final manually adjusted values reported for the model are:
+## 3. Model Calibration
 
-| Parameter | Final reported value | Applied to |
-|---|---:|---|
-| Snyder Standard Lag | 0.35 h | All 7 subbasins |
-| Snyder Peaking Coefficient | 0.30 | All 7 subbasins |
-| Muskingum `K` | 0.40 h | All 3 reaches |
-| Muskingum `X` | 0.20 | All 3 reaches |
-| SCS Curve Number (`CN`) | Subbasin-specific values; reported range: 40–95 | Each subbasin |
+Calibration was conducted using two approaches: automated optimisation within HEC-HMS and subsequent manual adjustment of the model parameters.
 
-The observed flood peak is reported as **10.16 m³/s**, with an observed peak time of **10:30**. The project report states that the final manual calibration achieved a close match in peak magnitude and timing. The exact simulated peak value and quantitative goodness-of-fit statistics (for example, NSE, RMSE, or percent error) have not been provided in the available project description and are therefore not claimed here.
+### 3.1 Automated Optimisation
 
-### Sensitivity observations recorded during calibration
+Several optimisation trials were performed to investigate the influence of the main hydrological parameters.
 
-- Increasing the SCS Curve Number reduces calculated losses and generally increases runoff volume and peak discharge.
-- Reducing Snyder Standard Lag produces a narrower, sharper hydrograph and shifts the peak earlier; increasing lag broadens the hydrograph and delays the peak.
-- The Snyder Peaking Coefficient affects the height and shape of the unit hydrograph and consequently the simulated peak discharge.
-- Increasing Muskingum `K` attenuates the routed flood peak, broadens the hydrograph, and can introduce a small timing delay.
+**SCS Curve Number**
 
-These are observations from the calibration exercises for this model, not universal parameter-response rules for every watershed or event.
+Automated optimisation increased the CN values of the two upstream subbasins, Subbasin1 and Subbasin2, to 93.945 and 88.922, respectively. Lower values were obtained for several other subbasins, with values around 54.687 reported for Subbasins 6 and 7.
 
-## Repository contents
+Although the simulated peak discharge improved, the timing and overall shape of the hydrograph remained unsatisfactory.
 
-Keep the original HEC-HMS project files together and preserve their relative paths. A suggested repository layout is:
+**Snyder Standard Lag**
 
-```text
-.
-├── README.md
-├── .gitignore
-├── Project1_Darband.hms
-├── Darband.basin
-├── Met_1.met
-├── Project1_Darband.gage
-├── Project1_Darband.run
-├── Control_1.control
-├── *.dss
-├── Darband.sqlite
-├── Project1_Darband.terrain
-├── basinStates/
-├── data/
-├── datavar/
-├── ensemble/
-├── forecast/
-├── frequency/
-├── gis/
-├── maps/
-├── montecarlo/
-├── optimizer/
-├── results/
-├── terrain/
-├── figures/
-│   ├── basin_model.png
-│   ├── hydrograph_calibration.png
-│   └── parameter_summary.png
-└── docs/
-    └── technical_report_redacted.pdf
-```
+The optimisation algorithm produced considerably larger lag values than the initial assumptions. For example, values of 11.250 h and 9.8176 h were obtained for Subbasins 1 and 2, respectively.
 
-This is a **suggested presentation structure**, not a claim that every listed figure or report is already included. Add only files that actually exist. In this layout, the contents of the original `Project1_Darband` folder are placed directly in the repository root, so `Project1_Darband.hms` remains alongside its companion HEC-HMS files. Preserve all original internal folder names and relative paths.
+These results shifted the simulated hydrograph towards later times and produced an excessively broad hydrograph. They were therefore rejected.
 
-The original folder also contains generated `.log` and `.out` files and an `.access` file. Review these before publication because diagnostic logs may contain local computer paths or other incidental information. Keep an untouched backup; do not remove or rename files from the original HEC-HMS project. HEC documentation identifies `.log` and `.out` as generated diagnostic files and `.access` as a control file, and warns that external changes can leave project files unsynchronised.
+**Snyder Peaking Coefficient**
 
-## Opening and running the model
+The automated optimisation reduced the coefficient to 0.10 for all subbasins. The resulting hydrograph did not provide a satisfactory improvement and this parameter setting was rejected.
 
-1. Install HEC-HMS. The exact software version used to create this project should be recorded here after checking **Help → About** in HEC-HMS.
-2. Download or clone this repository.
-3. Open the repository folder in HEC-HMS and select `Project1_Darband.hms` from the repository root.
-4. Check that the basin model, meteorologic model, gage data, control specifications, DSS records, terrain, and any GIS or map layers are found correctly.
-5. Select the saved simulation run (`Project1_Darband` / the run configured in the project) and compute it.
-6. Compare the simulated outlet hydrograph with the observed discharge data. Check the time window, time interval, units, and parameter values before interpreting the result.
+**Muskingum K**
 
-The project should be tested from the repository copy, not only from the original computer-specific folder. If HEC-HMS reports missing data, restore the referenced project files or update the paths from within HEC-HMS; do not rename or move individual model files manually.
+The routing optimisation returned an implausible K value of 150 hours, outside the prescribed search interval of 0.1–1.0 hours. This result was rejected and manual calibration was continued.
 
-## Figures and reporting
+### 3.2 Manual Calibration
 
-For a useful technical portfolio entry, include genuine screenshots or exported figures from the model, with captions and units:
+Following the unsuccessful automated optimisation trials, the parameters were adjusted manually through successive simulations and comparisons of the simulated and observed hydrographs.
 
-1. Basin model map showing the seven subbasins, three reaches, junctions, and outlet.
-2. Observed versus simulated outlet hydrograph, with the event date, time axis, and discharge units clearly labelled.
-3. A table of the final subbasin-specific CN values and the final Snyder and Muskingum parameters.
-4. A short summary of calibration attempts, rejected optimisation results, limitations, and any validation work completed later.
+The main adjustments included:
 
-Do not create or imply figures, performance metrics, or validation results that were not actually calculated.
+1. Reducing the Snyder Standard Lag to improve the timing of the simulated peak.
+2. Introducing the subbasin-specific CN values obtained during the earlier optimisation analysis.
+3. Adjusting the Snyder Peaking Coefficient to modify the simulated peak discharge.
+4. Increasing the Muskingum K parameter to improve flood-wave attenuation.
+5. Further adjusting the Snyder parameters to obtain a closer match between the simulated and observed hydrographs.
 
-## Data, reproducibility, and limitations
+The final manually adjusted parameter values reported in the study are summarised below.
 
-- The model is event-based and the documented calibration uses the 15 April 2013 storm. A separate event is required for an independent validation assessment.
-- The available project description does not provide a complete per-subbasin final CN table, the exact HEC-HMS version, or numerical goodness-of-fit metrics. Add these only after verifying them from the saved model and results.
-- Before making the repository public, confirm that the rainfall, discharge, DEM, GIS layers, maps, and any course-provided material may be redistributed. If redistribution is not permitted, do not upload those source datasets; provide a description of their provenance and access restrictions instead.
-- Remove personal identifiers, student numbers, signatures, private file paths, and other personal information from reports, screenshots, and model metadata before publication.
+### Final Calibrated Parameters
 
-## Software
+| Model Component | Parameter | Final Value | Application |
+|---|---|---:|---|
+| SCS-CN | Curve Number (CN) | 40–95 | Subbasin-specific values |
+| Snyder | Standard Lag | 0.35 h | All 7 subbasins |
+| Snyder | Peaking Coefficient | 0.30 | All 7 subbasins |
+| Muskingum | K | 0.40 h | All 3 reaches |
+| Muskingum | X | 0.20 | All 3 reaches |
 
-- **HEC-HMS:** version to be confirmed from the original installation (`Help → About`).
-- **Platform used for the project:** Windows (based on the project environment shown in the submitted screenshot).
+The final parameter configuration produced a close agreement between the simulated and observed hydrographs in terms of peak magnitude and timing, as reported in the course study.
 
-## Academic context
+The observed peak discharge was **10.16 m³/s**, occurring at approximately **10:30**.
 
-Prepared as an Engineering Hydrology course project. The repository documents the modelling workflow and calibration decisions for educational and portfolio purposes; it should not be treated as an independently validated operational flood-forecasting model.
+---
 
-## Author and contact
+## 4. Sensitivity Analysis
 
-Add your preferred professional name and a contact method here, or link to your GitHub profile. Do not publish student or other private identifiers.
+The effects of the main model parameters were examined during the manual calibration process.
 
+**SCS Curve Number (CN)**
 
-## Basin Model
+Increasing CN reduces calculated rainfall losses and increases effective rainfall, generally resulting in greater runoff volume and higher peak discharge.
 
-The Darband watershed was represented by seven subbasins and three river reaches connected through junctions.
+**Snyder Standard Lag**
 
-![HEC-HMS basin model showing seven subbasins and three reaches](figures/basin_model.png)
+Reducing the standard lag produces a sharper and narrower hydrograph and shifts the peak towards earlier times. Increasing the lag broadens the hydrograph and delays the peak.
 
-## Watershed Characteristics
+**Snyder Peaking Coefficient**
 
-The watershed was delineated and characterized using topographic and morphometric parameters.
+This parameter influences the magnitude and shape of the Snyder unit hydrograph and consequently affects the simulated peak discharge.
 
-![Darband watershed map](figures/watershed_map.png)
+**Muskingum K**
 
-## Model Calibration and Results
+Increasing K in the routing reaches results in greater attenuation of the flood peak, a broader hydrograph, and a slight delay in peak timing.
 
-The simulated hydrograph was compared with the observed discharge hydrograph to assess the calibration performance.
+These observations were obtained from the parameter adjustment exercises conducted for the Darband model.
 
-![Observed and simulated discharge hydrographs](figures/final_calibration_hydrograph.png)
+---
 
-## Calibrated Model Parameters
+## 5. Model Configuration and Results
 
-The following figure summarizes the final parameter values used in the manually calibrated model.
+The following figures present the main components and results of the hydrological modelling study.
 
-![Final calibrated HEC-HMS parameters](figures/calibrated_parameters.png)
+### Basin Model
 
-## Calibration Process
+The HEC-HMS basin model represents the seven subbasins, three river reaches, connecting junctions, and watershed outlet.
 
-The following figure illustrates selected stages of the manual calibration process.
+![Darband HEC-HMS Basin Model](figures/basin_model.png)
 
-![Comparison of calibration iterations](figures/calibration_iterations.png)
+### Watershed Characteristics
+
+The watershed topography and subbasin characteristics provide the geographical and morphometric basis for the hydrological model.
+
+![Darband Watershed Map](figures/watershed_map.png)
+
+### Hydrograph Calibration
+
+The outlet hydrograph was used to compare simulated and observed discharge during the 15 April 2013 rainfall event.
+
+![Observed and Simulated Hydrograph](figures/final_calibration_hydrograph.png)
+
+### Final Calibration Parameters
+
+The final parameter configuration reflects the results of the manual calibration process.
+
+![Final Calibrated Parameters](figures/calibrated_parameters.png)
+
+---
+
+## 6. Repository Contents
+
+The repository contains the HEC-HMS project files, associated model data, GIS-related resources, simulation outputs, and technical documentation.
+
+| File / Directory | Description |
+|---|---|
+| `Project1_Darband.hms` | Main HEC-HMS project file |
+| `Darband.basin` | Basin model configuration |
+| `Darband.sqlite` | Project database |
+| `Met_1.met` | Meteorologic model configuration |
+| `Met_1.dss` | Meteorologic data storage |
+| `Control_1.control` | Control specifications |
+| `Project1_Darband.gage` | Gage configuration |
+| `Project1_Darband.run` | Simulation run configuration |
+| `Project1_Darband.dss` | Simulation-related data storage |
+| `Project1_Darband.terrain` | Terrain configuration |
+| `gis/` | GIS-related project resources |
+| `maps/` | Map and spatial resources |
+| `results/` | Model results |
+| `terrain/` | Terrain-related resources |
+| `figures/` | Figures used in this documentation |
+
+Other associated DSS files and supporting project folders are retained to preserve the original HEC-HMS project structure.
+
+---
+
+## 7. Running the Model
+
+The project can be opened and examined in HEC-HMS using the following procedure:
+
+1. Open HEC-HMS.
+2. Open the project file `Project1_Darband.hms` from the repository root.
+3. Check that the basin model, meteorologic model, gage data, control specifications, and associated DSS records are correctly referenced.
+4. Open the saved simulation run.
+5. Compute the simulation and inspect the resulting outlet hydrograph.
+
+The repository preserves the project files and their relative folder structure. Keeping these files together is important for maintaining the model's internal references.
+
+---
+
+## 8. Scope and Limitations
+
+This study focuses on the calibration of a single observed rainfall–runoff event, dated 15 April 2013.
+
+The calibration results should be interpreted within the scope of this event-based modelling exercise.
+
+An independent validation using a separate rainfall event is not documented in this project. Therefore, the model should not be considered independently validated.
+
+The available course report also does not provide numerical goodness-of-fit statistics such as Nash–Sutcliffe Efficiency (NSE), Root Mean Square Error (RMSE), or percentage error. No such performance metrics are claimed here.
+
+The final CN values are reported as a subbasin-specific range of 40–95; the individual final values are not tabulated in this documentation.
+
+---
+
+## 9. Software
+
+**Hydrological Modelling Software:** HEC-HMS  
+**Study Location:** Darband Watershed, Tehran, Iran  
+**Modelling Approach:** Event-based rainfall–runoff simulation and parameter calibration
+
+---
+
+## Academic Context
+
+Engineering Hydrology Course Project
+
+This repository documents the development, calibration, and analysis of an event-based rainfall–runoff model for the Darband watershed using HEC-HMS.
+
+The complete technical report is available in [Darband_Technical_Report.pdf](Darband_Technical_Report.pdf).
