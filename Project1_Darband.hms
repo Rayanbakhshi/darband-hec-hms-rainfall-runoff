@@ -1,0 +1,27 @@
+Project: Project1-Darband
+     Description: 
+     Version: 4.13
+     Filepath Separator: \
+     DSS File Name: Project1_Darband.dss
+     Time Zone ID: Asia/Tehran
+End:
+
+Precipitation: Met 1
+     Filename: Met_1.met
+     Description: 
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37
+End:
+
+Basin: Darband
+     Filename: Darband.basin
+     Description: 
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08
+End:
+
+Control: Control 1
+     FileName: Control_1.control
+     Description: 
+End:
+

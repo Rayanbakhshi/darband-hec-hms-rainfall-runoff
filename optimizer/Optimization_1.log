@@ -1,0 +1,54 @@
+NOTE 17201:  Began computing Optimization analysis "Optimization 1" at time 09Dec2026, 19:10:16.
+NOTE 20364:  Found no parameter problems in meteorologic model "Met 1".
+NOTE 40049:  Found no parameter problems in basin model "Darband".
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach1".
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach2".
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach3".
+WARNING 40017:  Observed Discharge gage "Discharge Gage" at element "Sink-1" has some missing data.
+WARNING 17101:  Simplex search failed to converge after 500 iterations.
+WARNING 10312:  Gage "Kolakchal" contains 20 missing values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin2" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin3" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin5" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin1" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin6" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin4" contains 20 missing precipitation values that were set to zero.
+WARNING 21360:  Gage "Kolakchal" for subbasin "Subbasin7" contains 20 missing precipitation values that were set to zero.
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach1".
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach2".
+WARNING 41169:  Muskingum routing is unstable with the given parameters for reach "Reach3".
+WARNING 40017:  Observed Discharge gage "Discharge Gage" at element "Sink-1" has some missing data.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin2".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin2" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin2" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin2" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin3".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin3" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin3" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin3" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin5".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin5" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin5" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin5" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin1".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin1" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin1" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin1" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin6".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin6" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin6" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin6" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin4".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin4" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin4" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin4" is 1.0000 mm.
+WARNING 42403:  Time of concentration increased to one time interval (1.0000 hr) at subbasin "Subbasin7".
+WARNING 42409:  Could not converge the hydrograph for subbasin "Subbasin7" with specified Tp=0.50000 and Cp=0.60000.  Estimated parameters Tp=0.78600 and Cp=0.50000.
+NOTE 41959:  Clark parameters used to produce unit hydrograph for subbasin "Subbasin7" are Tc=1.0000 R=0.5000
+NOTE 42413:  Unit hydrograph volume for subbasin "Subbasin7" is 1.0000 mm.
+WARNING 41201:  12 negative inflows to element "Junction3" set to zero.
+     Equivalent volume (cu m): -2,183.9681
+WARNING 41201:  6 negative inflows to element "Sink-1" set to zero.
+     Equivalent volume (cu m): -1,707.2507
+NOTE 17202:  Finished computing Optimization analysis "Optimization 1" at time 09Dec2026, 19:10:16.
+NOTE 15312:  The total runtime for this simulation is 00:00.

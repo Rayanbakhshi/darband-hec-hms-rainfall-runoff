@@ -1,0 +1,18 @@
+<PAMDataset>
+  <Metadata domain="Esri">
+    <MDI key="PyramidResamplingType">NEAREST</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Metadata>
+      <MDI key="RepresentationType">THEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">268688.591989847</MDI>
+      <MDI key="STATISTICS_MAXIMUM">3943</MDI>
+      <MDI key="STATISTICS_MEAN">2859.5096120213</MDI>
+      <MDI key="STATISTICS_MINIMUM">1735</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">518.34995316885</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">54.09</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

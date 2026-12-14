@@ -1,0 +1,37 @@
+Gage Manager: 
+     Gage Manager: 
+     Version: 4.13
+     Filepath Separator: \
+End: 
+
+Gage: Discharge Gage
+     Gage: Discharge Gage
+     Gage Type: Flow
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:12:38
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: Manual Entry
+     Filename: Project1_Darband.dss
+     Pathname: //Discharge Gage/FLOW//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 15 April 2013, 00:00
+       End Time: 16 April 2013, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Kolakchal
+     Gage: Kolakchal
+     Gage Type: Precipitation
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:09:32
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: Manual Entry
+     Filename: Project1_Darband.dss
+     Pathname: //Kolakchal/PRECIP-CUM//1MIN/GAGE/
+     Variant: Variant-1
+       Start Time: 15 April 2013, 06:19
+       End Time: 15 April 2013, 11:36
+     End Variant: Variant-1
+End: 

@@ -1,0 +1,85 @@
+Meteorology: Met 1
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:15:46
+     Version: 4.13
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Weighted Gages
+     Air Temperature Method: None
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: No Evapotranspiration
+     Use Basin Model: Darband
+End:
+
+Gage: Kolakchal
+     Type: Recording
+End:
+
+Precip Method Parameters: Weighted Gages
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:15:54
+     Use HEC1 Weighting Scheme: Yes
+     Use Indexing: No
+     Allow Depth Override: No
+End:
+
+Subbasin: Subbasin4
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:18
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin3
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:15
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin2
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:10
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin1
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:06
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin7
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:28
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin6
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:24
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:
+
+Subbasin: Subbasin5
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:37:21
+     Gage: Kolakchal
+     Volume Weight: 1
+     Temporal Distribution Weight: 1
+End:

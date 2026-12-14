@@ -1,0 +1,19 @@
+Version: 4.13
+Build: 134654
+Time Stamp: 9 December 2026, 17:23:58
+Java: 17.0.11
+
+Available Message
+Cannot invoke "hms.model.y.p()" because the return value of "hms.model.g.q.f()" is null
+
+Available Stack Trace
+java.lang.NullPointerException: Cannot invoke "hms.model.y.p()" because the return value of "hms.model.g.q.f()" is null
+	at hms.model.g.q.a(Unknown Source)
+	at hms.model.g.f.aO(Unknown Source)
+	at hms.model.g.f.a(Unknown Source)
+	at hms.f.b.bv.a(Unknown Source)
+	at hms.f.b.bv.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)

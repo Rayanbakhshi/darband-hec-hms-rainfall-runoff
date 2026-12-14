@@ -1,0 +1,438 @@
+Basin: Darband
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 08:27:00
+     Version: 4.13
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: Subbasin2
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.86594117678876
+     Longitude Degrees: 51.41477910547547
+     Canvas X: 537446.3253029934
+     Canvas Y: 3969158.950247546
+     Area: 5.4598
+     Downstream: Junction2
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 70
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Subbasin: Subbasin3
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.85508673086381
+     Longitude Degrees: 51.40456381274833
+     Canvas X: 536529.0620054132
+     Canvas Y: 3967951.188551676
+     Area: 3.5936
+     Downstream: Junction2
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 80
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Junction: Junction2
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 08:27:00
+     Canvas X: 537902.9375
+     Canvas Y: 3966677.0
+     Downstream: Reach1
+End:
+
+Reach: Reach1
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:04:20
+     Canvas X: 538177.9375
+     Canvas Y: 3966377.0
+     From Canvas X: 537902.9375
+     From Canvas Y: 3966677.0
+     Downstream: Junction3
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.4
+     Muskingum x: 0.2
+     Muskingum Steps: 1
+     Channel Loss: None
+End:
+
+Subbasin: Subbasin5
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.86440281166649
+     Longitude Degrees: 51.44273041191897
+     Canvas X: 539970.5616563504
+     Canvas Y: 3968999.3891976755
+     Area: 4.3292
+     Downstream: Junction1
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 50
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Subbasin: Subbasin1
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.86758229659957
+     Longitude Degrees: 51.42706171704126
+     Canvas X: 538554.4129597079
+     Canvas Y: 3969345.744929692
+     Area: 2.3112
+     Downstream: Junction1
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 95
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Junction: Junction1
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 08:27:00
+     Canvas X: 538752.9375
+     Canvas Y: 3967789.5
+     Downstream: Reach2
+End:
+
+Reach: Reach2
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:04:20
+     Canvas X: 538177.9375
+     Canvas Y: 3966377.0
+     From Canvas X: 538752.9375
+     From Canvas Y: 3967789.5
+     Downstream: Junction3
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.4
+     Muskingum x: 0.2
+     Muskingum Steps: 1
+     Channel Loss: None
+End:
+
+Subbasin: Subbasin6
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.84832691614609
+     Longitude Degrees: 51.43020631556421
+     Canvas X: 538847.6972520531
+     Canvas Y: 3967211.3177511054
+     Area: 1.9788
+     Downstream: Junction3
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 40
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Subbasin: Subbasin4
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.8443389290152
+     Longitude Degrees: 51.421439310661135
+     Canvas X: 538057.9360859728
+     Canvas Y: 3966765.5534502263
+     Area: 0.2762
+     Downstream: Junction3
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 75
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Junction: Junction3
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 08:27:00
+     Canvas X: 538177.9375
+     Canvas Y: 3966377.0
+     Downstream: Reach3
+End:
+
+Reach: Reach3
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:04:20
+     Canvas X: 538465.4375
+     Canvas Y: 3964264.5
+     From Canvas X: 538177.9375
+     From Canvas Y: 3966377.0
+     Downstream: Sink-1
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.4
+     Muskingum x: 0.2
+     Muskingum Steps: 1
+     Channel Loss: None
+End:
+
+Subbasin: Subbasin7
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 16:08:49
+     Latitude Degrees:  35.834065677296145
+     Longitude Degrees: 51.42235167621288
+     Canvas X: 538145.2453790233
+     Canvas Y: 3965626.475702704
+     Area: 3.2186
+     Downstream: Sink-1
+
+     Discretization: None
+     File: Darband.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 40
+
+     Transform: Snyder
+     Snyder Method: Standard
+     Snyder Tp: 0.35
+     Snyder Cp: 0.3
+
+     Baseflow: None
+End:
+
+Sink: Sink-1
+     Last Modified Date: 8 December 2026
+     Last Modified Time: 09:13:08
+     Canvas X: 538465.4375
+     Canvas Y: 3964264.5
+     Observed Hydrograph Gage: Discharge Gage
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     Element Layer:
+          Name: Reaches
+          Layer shown: Yes
+     End Layer:
+     2D Connection Layer:
+          Layer shown: No
+     End Layer:
+     Map Layer:
+          Filename: Darband.sqlite
+          Layer:13
+          Display name: Centroidal Flowpath
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: Darband.sqlite
+          Layer:12
+          Display name: Centroid
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: Darband.sqlite
+          Layer:14
+          Display name: 10-85 Flowpath
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: Darband.sqlite
+          Layer:11
+          Display name: Longest Flowpath
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Element Layer:
+          Name: Subbasins
+          Layer shown: Yes
+     End Layer:
+     Discretization Layer:
+          Layer shown: No
+     End Layer:
+     Breakpoint Layer:
+          Layer shown: Yes
+     End Layer:
+     Base Layer:
+          Name: Identified Streams
+          Layer shown: Yes
+          Properties Filename: maps\streams5250113422026.xml
+     End Layer:
+     Base Layer:
+          Name: Flow Accumulation
+          Layer shown: Yes
+          Properties Filename: maps\flowaccum4248113422026.xml
+     End Layer:
+     Base Layer:
+          Name: Flow Direction
+          Layer shown: Yes
+          Properties Filename: maps\flowdir4248113422026.xml
+     End Layer:
+     Base Layer:
+          Name: Sink Locations
+          Layer shown: Yes
+          Properties Filename: maps\sinklocs3348113422026.xml
+     End Layer:
+     Base Layer:
+          Name: Sink Fill
+          Layer shown: Yes
+          Properties Filename: maps\sinkfill3348113422026.xml
+     End Layer:
+     Base Layer:
+          Name: Terrain
+          Layer shown: Yes
+          Properties Filename: maps\elevation5548103422026.xml
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["WGS_1984_UTM_Zone_39N",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4326"]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",51],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","32639"]]
+     Terrain: Terrain 1
+     Break Point: Break Point 1
+          X Coordinate: 538443.9237237119
+          Y Coordinate: 3964246.5246604728
+     End Break Point:
+     reach_prefix: Reach
+     junction_insert: true
+     junction_prefix: Junction
+     subbasin_prefix: Subbasin
+End:
+
+Basin Schematic Properties:
+     Last View N: 3969345.744929692
+     Last View S: 3964264.5
+     Last View W: 536529.0620054132
+     Last View E: 539970.5616563504
+     Maximum View N: 3969345.744929692
+     Maximum View S: 3964264.5
+     Maximum View W: 536529.0620054132
+     Maximum View E: 539970.5616563504
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:

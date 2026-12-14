@@ -1,0 +1,142 @@
+Optimization Analysis: Optimization 1
+     Description: 
+     Version: 4.13
+     Log File: Optimization_1.log
+     DSS File: Optimization_1.dss
+     Last Modified Date: 9 December 2026
+     Last Modified Time: 15:42:15
+     Last Execution Date: 9 December 2026
+     Last Execution Time: 15:40:16
+
+     Basin Model Name: Darband
+     Met Model Name: Met 1
+
+     Time Zone GMT Offset: 12600000
+     Start Date: 14 April 2013
+     Start Time: 24:00
+     End Date: 15 April 2013
+     End Time: 24:00
+     Time Interval: 60
+     Time-Series Output: Save All
+
+     Goal Type: Minimize
+     Target Element Name: Sink-1
+     Objective Type: Flow Error
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+
+Search Method: Simplex
+     Search Method Modified Date: 9 December 2026
+     Search Method Time: 17:27:13
+     Search Tolerance: 0.001
+     Tolerance Modified Date: 8 December 2026
+     Tolerance Modified Time: 10:09:52
+     Maximum Iterations: 500
+     Maximum Iterations Modified Date: 8 December 2026
+     Maximum Iterations Modified Time: 14:50:01
+     Tolerance Type: Relative
+End Search Method: 
+
+Objective Function: Percent Error in Peak Flow
+     Data Transformation: None
+     Start Date: 14 April 2013
+     Start Time: 24:00
+     End Date: 15 April 2013
+     End Time: 24:00
+     Percent Missing Allowed: 
+     Objective Function Modified Date: 9 December 2026
+     Objective Function Modified Time: 17:27:13
+End Objective Function:
+
+Optimization Variable: 
+     Target Name: Subbasin1
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:41:51
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin2
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:41:55
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin3
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:41:58
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin4
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:42:02
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin5
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:42:07
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin6
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:42:10
+End Optimization Variable:
+
+Optimization Variable: 
+     Target Name: Subbasin7
+     Method Category: Loss Rate
+     Parameter Name: Curve Number
+     Instance: 0
+     Initial Value: 70
+     Minimum Constraint: 35
+     Maximum Constraint: 99.0
+     Locked: Yes
+     Parameter Modified Date: 9 December 2026
+     Parameter Modified Time: 15:42:15
+End Optimization Variable:
+
+End Optimization Analysis: Optimization 1
