@@ -5,8 +5,6 @@ Optimization Analysis: Optimization 1
      DSS File: Optimization_1.dss
      Last Modified Date: 9 December 2026
      Last Modified Time: 15:42:15
-     Last Execution Date: 9 December 2026
-     Last Execution Time: 15:40:16
 
      Basin Model Name: Darband
      Met Model Name: Met 1
@@ -26,8 +24,8 @@ Optimization Analysis: Optimization 1
      Time Series Results Manager End:
 
 Search Method: Simplex
-     Search Method Modified Date: 9 December 2026
-     Search Method Time: 17:27:13
+     Search Method Modified Date: 14 December 2026
+     Search Method Time: 08:38:12
      Search Tolerance: 0.001
      Tolerance Modified Date: 8 December 2026
      Tolerance Modified Time: 10:09:52
@@ -44,8 +42,8 @@ Objective Function: Percent Error in Peak Flow
      End Date: 15 April 2013
      End Time: 24:00
      Percent Missing Allowed: 
-     Objective Function Modified Date: 9 December 2026
-     Objective Function Modified Time: 17:27:13
+     Objective Function Modified Date: 14 December 2026
+     Objective Function Modified Time: 08:38:12
 End Objective Function:
 
 Optimization Variable: 

@@ -322,7 +322,7 @@ Basin Layer Properties:
           Layer shown: Yes
      End Layer:
      2D Connection Layer:
-          Layer shown: No
+          Layer shown: Yes
      End Layer:
      Map Layer:
           Filename: Darband.sqlite
@@ -330,7 +330,7 @@ Basin Layer Properties:
           Display name: Centroidal Flowpath
           Minimum Scale: Undefined
           Maximum Scale: Undefined
-          Layer shown: Yes
+          Layer shown: No
      End Layer:
      Map Layer:
           Filename: Darband.sqlite
@@ -346,7 +346,7 @@ Basin Layer Properties:
           Display name: 10-85 Flowpath
           Minimum Scale: Undefined
           Maximum Scale: Undefined
-          Layer shown: Yes
+          Layer shown: No
      End Layer:
      Map Layer:
           Filename: Darband.sqlite
@@ -354,7 +354,7 @@ Basin Layer Properties:
           Display name: Longest Flowpath
           Minimum Scale: Undefined
           Maximum Scale: Undefined
-          Layer shown: Yes
+          Layer shown: No
      End Layer:
      Element Layer:
           Name: Subbasins
@@ -364,21 +364,21 @@ Basin Layer Properties:
           Layer shown: No
      End Layer:
      Breakpoint Layer:
-          Layer shown: Yes
+          Layer shown: No
      End Layer:
      Base Layer:
           Name: Identified Streams
-          Layer shown: Yes
+          Layer shown: No
           Properties Filename: maps\streams5250113422026.xml
      End Layer:
      Base Layer:
           Name: Flow Accumulation
-          Layer shown: Yes
+          Layer shown: No
           Properties Filename: maps\flowaccum4248113422026.xml
      End Layer:
      Base Layer:
           Name: Flow Direction
-          Layer shown: Yes
+          Layer shown: No
           Properties Filename: maps\flowdir4248113422026.xml
      End Layer:
      Base Layer:
